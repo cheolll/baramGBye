@@ -1,0 +1,41 @@
+
+.party-ranking-page {
+  padding: 24px;
+  min-width: 0;
+}
+
+.party-ranking-header {
+  margin-bottom: 24px;
+}
+
+.party-ranking-header h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: #1e293b;
+}
+
+.party-ranking-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.party-detail-button {
+  padding: 6px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #475569;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.party-detail-button:hover {
+  background: #f1f5f9;
+}
+
+@media (max-width: 768px) {
+  .party-ranking-page {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,131 @@
+.character-page {
+  padding: 24px;
+  min-width: 0;
+}
+
+.character-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.character-page-header h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: #1e293b;
+}
+
+.character-page-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.character-create-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.character-create-button:hover {
+  background: #1d4ed8;
+}
+
+.character-summary {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  min-width: 160px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.summary-card span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.summary-card strong {
+  color: #1e293b;
+  font-size: 24px;
+}
+
+.character-name {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.combat-power {
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.edit-button {
+  padding: 6px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #475569;
+  cursor: pointer;
+}
+
+.edit-button:hover {
+  background: #f1f5f9;
+}
+
+.character-empty {
+  padding: 60px 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.character-empty h2 {
+  margin: 0 0 10px;
+  color: #334155;
+  font-size: 18px;
+}
+
+.character-empty p {
+  margin: 0 0 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .character-page {
+    padding: 16px;
+  }
+
+  .character-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.highlight-stat {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: #dbeafe;
+    color: #1e40af;
+    font-weight: 800;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+}

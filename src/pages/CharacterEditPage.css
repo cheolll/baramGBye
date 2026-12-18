@@ -1,0 +1,136 @@
+.character-edit-page {
+    width: 100%;
+}
+
+.edit-page-header {
+    margin-bottom: 28px;
+}
+
+.edit-page-header h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+    color: #172554;
+}
+
+.edit-page-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.character-edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+}
+
+.character-edit-form .form-section {
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.character-edit-form .form-section h2 {
+    margin: 0 0 20px;
+    font-size: 17px;
+    color: #1e293b;
+}
+
+.character-edit-form .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.character-edit-form .form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.character-edit-form .form-field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.character-edit-form .form-field input,
+.character-edit-form .form-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fff;
+}
+
+.character-edit-form .form-field input:focus,
+.character-edit-form .form-field select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.character-edit-form .total-combat-power {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    padding: 18px;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #1e40af;
+}
+
+.character-edit-form .total-combat-power strong {
+    font-size: 22px;
+}
+
+.character-edit-form .form-error {
+    margin: 0;
+    color: #dc2626;
+    font-size: 14px;
+}
+
+.character-edit-form .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.character-edit-form .form-actions button,
+.character-edit-page>button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.character-edit-form .cancel-button {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.character-edit-form .submit-button {
+    background: #2563eb;
+    color: #fff;
+}
+
+.character-edit-form .form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+    .character-edit-form .form-section {
+        padding: 18px;
+    }
+
+    .character-edit-form .form-grid {
+        grid-template-columns: 1fr;
+    }
+}

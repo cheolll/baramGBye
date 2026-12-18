@@ -1,0 +1,82 @@
+.ranking-page {
+    padding: 24px;
+    min-width: 0;
+}
+
+.ranking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.ranking-header h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    color: #1e293b;
+}
+
+.ranking-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.ranking-summary {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.ranking-summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    min-width: 160px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.ranking-summary-card span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.ranking-summary-card strong {
+    color: #1e293b;
+    font-size: 24px;
+}
+
+.ranking-number {
+    font-weight: 600;
+}
+
+.ranking-top-1 {
+    color: #d97706;
+}
+
+.ranking-top-2 {
+    color: #64748b;
+}
+
+.ranking-top-3 {
+    color: #b45309;
+}
+
+.ranking-character-name {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.ranking-combat-power {
+    font-weight: 700;
+    color: #2563eb;
+}
+
+@media (max-width: 768px) {
+    .ranking-page {
+        padding: 16px;
+    }
+}
