@@ -4,7 +4,7 @@ import './index.css'
 import App from './App.tsx'
 import { QueryClientProvider } from '@tanstack/react-query';
 import { AuthProvider } from './contexts/AuthContext.tsx';
-import { BrowserRouter } from 'react-router-dom';
+import { BrowserRouter, HashRouter } from 'react-router-dom';
 import GlobalLoading from './components/common/GlobalLoading.tsx';
 import GlobalError from './components/common/GlobalError.tsx';
 import { queryClient } from './lib/queryClient.ts';
@@ -17,9 +17,9 @@ createRoot(document.getElementById('root')!).render(
         <QueryClientProvider client={queryClient}>
             <ErrorProvider>
                 <AuthProvider>
-                    <BrowserRouter>
+                    <HashRouter>
                         <App />
-                    </BrowserRouter>
+                    </HashRouter>
                 </AuthProvider>
 
                 <GlobalLoading />
@@ -28,3 +28,21 @@ createRoot(document.getElementById('root')!).render(
         </QueryClientProvider>
     </StrictMode>
 );
+
+
+// createRoot(document.getElementById('root')!).render(
+//     <StrictMode>
+//         <QueryClientProvider client={queryClient}>
+//             <ErrorProvider>
+//                 <AuthProvider>
+//                     <BrowserRouter>
+//                         <App />
+//                     </BrowserRouter>
+//                 </AuthProvider>
+
+//                 <GlobalLoading />
+//                 <GlobalError />
+//             </ErrorProvider>
+//         </QueryClientProvider>
+//     </StrictMode>
+// );
