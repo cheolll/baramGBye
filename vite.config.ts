@@ -5,7 +5,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   // GitHub 저장소 이름
-  base: '/BaramGBye/',
+  base: '/baramGBye/',
 
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
