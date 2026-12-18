@@ -11,6 +11,9 @@ export const gasRequest = async <T>(
         throw new Error("GAS URL이 설정되지 않았습니다.");
     }
 
+    console.log("요청 action:", action);
+    console.log("요청 params:", params);
+
     const response = await fetch(GAS_URL, {
         method: "POST",
         headers: {
