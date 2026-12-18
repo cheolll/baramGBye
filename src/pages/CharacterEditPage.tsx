@@ -26,7 +26,7 @@ const CharacterEditPage = () => {
     const { characterId } = useParams<{ characterId: string }>();
     const navigate = useNavigate();
 
-    const { data, isLoading, isError } = useGetCharacters();
+    const { data, isError } = useGetCharacters();
     const { mutateAsync, isPending } = useUpdateCharacter();
 
     const [form, setForm] = useState<CreateCharacterRequest>(initialForm);
